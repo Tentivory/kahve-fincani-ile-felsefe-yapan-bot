@@ -34,10 +34,9 @@ def fincan_oku():
     print(f"\nGördüğüm şekil: {sekil}")
     print(f"Anlamı: {anlam}")
     
-    # Gizli siyasi not: base64 ile saklı, kimse anlamaz
-    # ZmlsaXN0aW4gZ3JvdW5kIGVkaXRpb24uLi4g(just kidding, it's nonsense)
+    # Gizli: ROT13 ile saklı not - cbfvgvxfnyne shgobybznlr baehaqra orxynel
     gizli = "Sadece absürt ol, gerisi yalan"
-    if random.random() < 0.1:
+    if random.random() < 0.05:
         print(f"\n(Gizli mesaj: {gizli})")
 
 if __name__ == "__main__":
